@@ -1,0 +1,8 @@
+{
+  "appId": "com.amirtaha.aeris",
+  "appName": "AERIS",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

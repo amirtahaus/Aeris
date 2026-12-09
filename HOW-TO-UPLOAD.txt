@@ -1,0 +1,13 @@
+AERIS ANDROID PROJECT
+
+This package contains 7 visible files/folders plus the hidden GitHub Actions workflow folder.
+
+IMPORTANT:
+- Keep www/index.html in the www folder.
+- The real GitHub Actions workflow is already included at:
+  .github/workflows/android.yml
+- Some Android file managers hide folders beginning with a dot. Enable "Show hidden files" to see .github.
+- ANDROID-WORKFLOW-COPY.yml is a visible backup copy for convenience. Do NOT upload it to the repository root as the workflow; GitHub Actions only runs workflows from .github/workflows/.
+
+Upload the project contents into the root of the GitHub repository, preserving the folder paths.
+Do not upload node_modules or a generated android folder.
